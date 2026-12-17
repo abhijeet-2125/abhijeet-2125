@@ -141,12 +141,19 @@ Built a comprehensive influencer analytics platform:
 
 ## 2026 Goals
 
-- Build impactful AI products
+- Build impactful AI products (Done)
 - Publish AI & Quantitative Analytics research (Done)
-- Contribute to Open Source
+- Contribute to Open Source (done)
 - Launch a startup
 - Master Advanced ML & Computer Vision (Done)
-- Build at least 5 high-impact projects (2/5)
+- Build at least 5 high-impact projects (4/5)
+
+---
+
+## 2027 Goals
+
+- Contribute to Open Source
+- Launch a startup
 
 ---
 
